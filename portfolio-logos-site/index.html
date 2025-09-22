@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Investments — Logo Grid</title>
+  <meta name="description" content="A lightweight, responsive grid showing logos of my venture investments." />
+  <link rel="preload" href="styles.css" as="style" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#grid">Skip to portfolio</a>
+  <header class="site-header">
+    <h1>My Venture Investments</h1>
+    <p class="tagline">A selection of companies I've backed.</p>
+    <div class="controls">
+      <input type="search" id="search" placeholder="Filter by name…" aria-label="Filter companies" />
+      <label class="toggle">
+        <input type="checkbox" id="toggle-names" aria-label="Show company names" />
+        <span>Show names</span>
+      </label>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div id="grid" class="logo-grid" role="list" aria-label="Portfolio companies"></div>
+    <noscript>
+      <p>Please enable JavaScript to see the portfolio grid.</p>
+    </noscript>
+  </main>
+
+  <footer class="site-footer">
+    <small>&copy; <span id="year"></span> Your Name • Last updated <time id="updated"></time></small>
+  </footer>
+
+  <!-- Inline data so the page works when opened directly from disk. -->
+  <script id="companies-data" type="application/json">
+[
+  {
+    "name": "Kingdom Supercultures",
+    "url": "",
+    "logo": "assets/logos/kingdom-supercultures.svg"
+  },
+  {
+    "name": "Lykos",
+    "url": "",
+    "logo": "assets/logos/lykos.svg"
+  },
+  {
+    "name": "Rebuild",
+    "url": "",
+    "logo": "assets/logos/rebuild-white.svg",
+    "outlineOnLight": true
+  }
+]
+  </script>
+  <script src="script.js" defer></script>
+</body>
+</html>
